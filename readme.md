@@ -1,33 +1,49 @@
-# Portfolio Terminal
+# Parth Asopa - Portfolio
 
-A sleek, hacker-themed terminal UI designed as a portfolio landing page. Features an animated system initialization sequence with a cyberpunk aesthetic that creates an engaging first impression for visitors.
+Personal portfolio website for Parth Asopa, a Computer Science and Engineering student specializing in Cybersecurity at VIT-AP University.
 
 ## Overview
 
-This project showcases a stylish alternative to traditional portfolio landing pages. Instead of conventional layouts, it presents your portfolio through an immersive terminal interface that feels modern and tech-forward.
+The site presents Parth's education, part-time cybersecurity analyst experience, technical skills, projects, achievements, and contact links in a responsive single-page layout.
 
-## Design Features
+Featured projects include:
 
-- **Authentic Terminal Aesthetics**: Mimics a classic bash terminal with proper styling and interactions
-- **Animated Initialization Sequence**: Messages appear sequentially with staggered timing, creating a dynamic loading experience
-- **Color-Coded Output**:
-  - 🟢 **Success messages** (green `#00ff41`)
-  - 🟡 **Warnings** (yellow `#ffbd2e`)
-  - 🔵 **Info messages** (cyan `#00bfff`)
-- **Blinking Cursor**: Adds authenticity with a continuously animated cursor
-- **Glowing Terminal Effect**: Green neon glow around the terminal container for that classic hacker vibe
-- **Responsive Layout**: Centered, fluid design that adapts to different screen sizes
+- **Briefd** - An AI-powered cybersecurity news briefing Progressive Web App built with React, Vite, the Groq API, IndexedDB, and Vercel serverless functions.
+- **WordPress E-Commerce Website** - A local business storefront built with WordPress, LocalWP, and WooCommerce plugins.
 
-## Current Status
+## Technologies
 
-The terminal displays a "system initialization" sequence with placeholder messages indicating the portfolio is under construction. This creates anticipation and a memorable first interaction.
+- HTML5
+- CSS3
+- JavaScript
+- Space Grotesk via Google Fonts
+- Responsive CSS layout with mobile breakpoints
 
-## Customization
+## Project Structure
 
-The [script.js](script.js) file contains the `logData` array where you can easily customize:
+```text
+Portfolio/
+|-- index.html    # Page structure and portfolio content
+|-- styles.css    # Layout, theme, and responsive styles
+|-- script.js     # JavaScript entry point for future interactions
+|-- LICENSE
+|-- readme.md
+```
 
-- Message text
-- Message type (info, warning, success)
-- Display timing/delays
+## Run Locally
 
-Perfect for adding project announcements, system status messages, or creative intro sequences as your portfolio develops.
+No build step or dependency installation is required. Open [index.html](index.html) in a browser, or serve the folder with any local static web server.
+
+For example, with Python installed:
+
+```bash
+python -m http.server
+```
+
+Then visit `http://localhost:8000`.
+
+## Links
+
+- Live Briefd project: [briefdbyparth.vercel.app](https://briefdbyparth.vercel.app)
+- GitHub: [github.com/ParthAsopa](https://github.com/ParthAsopa)
+- LinkedIn: [linkedin.com/in/parth-asopa-a32ba133b](https://www.linkedin.com/in/parth-asopa-a32ba133b)

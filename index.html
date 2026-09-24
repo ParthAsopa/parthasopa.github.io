@@ -1,27 +1,250 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>System Initializing...</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parth Asopa — Cybersecurity Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
-    <div class="terminal-container">
-        <div class="terminal-header">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-            <span class="title">bash -- root@server</span>
-        </div>
-        <div class="terminal-body">
-            <div id="console-output"></div>
-            <div class="input-line">
-                <span class="prompt">root@server:~$</span>
-                <span class="cursor">_</span>
-            </div>
-        </div>
+
+  <!-- Nav -->
+  <nav>
+    <a href="#hero" class="nav-logo">PA</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hey, I'm</p>
+      <h1 class="hero-name">Parth Asopa</h1>
+      <p class="hero-role">Cybersecurity Student &amp; Builder</p>
+      <p class="hero-desc">
+        B.Tech Computer Science and Engineering student at VIT-AP, building practical projects
+        across cybersecurity, AI-powered applications, and web development.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="https://github.com/ParthAsopa" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+      </div>
     </div>
-    <script src="script.js"></script>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <p class="section-label">About</p>
+    <h2>Who I am</h2>
+    <p>
+      I'm a <span>B.Tech Computer Science and Engineering (Cybersecurity)</span> student at VIT-AP University.
+      I enjoy turning ideas into useful software and developing practical skills through cybersecurity labs,
+      competitions, and hands-on projects.
+    </p>
+    <p>
+      My interests include <span>network reconnaissance</span>, vulnerability discovery, digital forensics,
+      and building accessible AI-powered tools. I also contribute to technical operations and events through
+      SEDS VIT-AP.
+    </p>
+    <div class="about-stats">
+      <div>
+        <span class="stat-value">8.27</span>
+        <span class="stat-label">CGPA</span>
+      </div>
+      <div>
+        <span class="stat-value">2024</span>
+        <span class="stat-label">Batch (graduating 2028)</span>
+      </div>
+      <div>
+        <span class="stat-value">VIT-AP</span>
+        <span class="stat-label">University</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <p class="section-label">Experience</p>
+    <h2>Where I contribute</h2>
+    <div class="edu-list">
+      <div class="edu-item">
+        <div class="edu-year">Jun 2026 – Present</div>
+        <div>
+          <div class="edu-degree">Cybersecurity Analyst (Part-Time)</div>
+          <div class="edu-place">DynamicPacks Technologies · Remote</div>
+          <ul class="detail-list">
+            <li>Conduct cloud security assessments across GCP and AWS environments for enterprise clients.</li>
+            <li>Prepare assessment requirement documents covering access prerequisites, VDI specifications, and endpoint
+              configurations.</li>
+            <li>Support client coordination, proof-of-concept meetings, and assessment scoping alongside senior team
+              members.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <p class="section-label">Skills</p>
+    <h2>What I work with</h2>
+    <div class="skills-grid">
+      <div class="skill-item">
+        <div class="skill-name">Python</div>
+        <div class="skill-sub">Intermediate</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">C / C++</div>
+        <div class="skill-sub">Beginner</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Java</div>
+        <div class="skill-sub">Beginner</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Security Tools</div>
+        <div class="skill-sub">Burp Suite, Nmap, Wireshark</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Forensics</div>
+        <div class="skill-sub">FTK Imager, digital forensics</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Platforms</div>
+        <div class="skill-sub">Kali Linux, TryHackMe, picoCTF</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Web Development</div>
+        <div class="skill-sub">HTML, CSS, React, Vite</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Networking</div>
+        <div class="skill-sub">Reconnaissance, packet analysis</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <p class="section-label">Projects</p>
+    <h2>Things I've built</h2>
+    <div class="projects-list">
+
+      <div class="project-item">
+        <div>
+          <div class="project-name">Briefd — AI-Powered Cybersecurity News Briefing</div>
+          <div class="project-desc">
+            Progressive Web App that aggregates cybersecurity news from six major sources, summarizes
+            each story with the Groq API, and reads stories aloud with the Web Speech API.
+          </div>
+          <div class="project-tags">
+            <span class="tag">React + Vite</span>
+            <span class="tag">Groq API</span>
+            <span class="tag">PWA</span>
+            <span class="tag">IndexedDB</span>
+          </div>
+        </div>
+        <a href="https://briefdbyparth.vercel.app" target="_blank" rel="noopener" class="project-link">Live ↗</a>
+      </div>
+
+      <div class="project-item">
+        <div>
+          <div class="project-name">WordPress E-Commerce Website</div>
+          <div class="project-desc">
+            Fully functional e-commerce website for a local business, developed with LocalWP and
+            WordPress plugins for storefront, product management, and checkout flows.
+          </div>
+          <div class="project-tags">
+            <span class="tag">WordPress</span>
+            <span class="tag">LocalWP</span>
+            <span class="tag">WooCommerce</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Activities -->
+  <section id="activities">
+    <p class="section-label">Achievements &amp; Activities</p>
+    <h2>Beyond the classroom</h2>
+    <div class="edu-list">
+      <div class="edu-item">
+        <div class="edu-year">April 2026</div>
+        <div>
+          <div class="edu-degree">Recon 2k26 — National Workshop on System Security</div>
+          <div class="edu-place">VIT-AP University, Vijayawada</div>
+          <ul class="detail-list">
+            <li>Placed approximately 12th in the overnight CTF with Team Space Pirates.</li>
+            <li>Won the NFC Hunt mini-CTF, placing 1st overall; also participated in King of the Hill.</li>
+            <li>Attended sessions on web shell attacks, Apple exploit analysis, and game hacking.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-year">2024 – Present</div>
+        <div>
+          <div class="edu-degree">Tech Team Lead (previously Member) — SEDS VIT-AP</div>
+          <div class="edu-place">Space Exploration and Development Society</div>
+          <ul class="detail-list">
+            <li>Oversee technical infrastructure and operations for two VITAPP Tech Fest events.</li>
+            <li>Solved approximately 80 beginner-level picoCTF challenges across web, cryptography, and forensics.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <p class="section-label">Education</p>
+    <h2>Academic background</h2>
+    <div class="edu-list">
+
+      <div class="edu-item">
+        <div class="edu-year">2024 – 2028</div>
+        <div>
+          <div class="edu-degree">B.Tech — Computer Science &amp; Engineering (Cybersecurity)</div>
+          <div class="edu-place">VIT-AP University, Andhra Pradesh</div>
+          <span class="edu-cgpa">CGPA 8.27</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <p class="section-label">Contact</p>
+    <p class="contact-line">
+      Interested in <strong>security research, hackathons,</strong> or just want to connect?
+    </p>
+    <div class="contact-links">
+      <a href="mailto:parthasopa09@gmail.com" class="contact-link">parthasopa09@gmail.com</a>
+      <a href="https://github.com/ParthAsopa" target="_blank" rel="noopener" class="contact-link">GitHub</a>
+      <a href="https://www.linkedin.com/in/parth-asopa-a32ba133b" target="_blank" rel="noopener"
+        class="contact-link">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Parth Asopa</footer>
+
+  <script src="script.js" defer></script>
 </body>
+
 </html>
